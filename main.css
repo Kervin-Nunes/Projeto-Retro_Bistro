@@ -1,0 +1,62 @@
+/* Não há necessidade do comando reset usando bootstrap, ele é feito automaticamente */
+
+body {
+    font-family: Roboto, sans-serif;
+}
+
+.navbar {
+    background-color: #e15f41; /* Cor de fundo da navbar laranja */
+}
+
+#cabecalho .nav .nav-link.active {
+    background-color: #fff; /* Cor de fundo do botão em branco */
+    color: #e15f41; /* Cor do texto do botão em laranja */
+}
+
+#cabecalho .nav .nav-link,
+.navbar-brand,
+.navbar-brand:hover,
+.nav-cardapio .nav-link.active:hover{
+    color: #fff; /*Cor do restante dos textos em branco*/
+}
+
+.navbar-toggler {
+    background-color: #ffeae6; /* Cor de fundo do botão de menu em branco */
+}
+
+.section-title {
+    font-family: Pacifico, cursive;
+}
+
+#sobre-bistro, #cardapio {
+    background-color: #ffeae6; /* Cor de fundo da seção sobre o bistrô em branco */
+}
+
+.text-colored {
+    color: #e15f41; /* Cor laranja para textos específicos */
+}
+
+.nav-cardapio .nav-link.active,
+#fale-conosco button {
+    background-color: #e15f41; /* Cor de fundo do botão ativo em laranja */
+    color: #fff; /*Cor do texto do botão ativo em branco */
+}
+
+.nav-cardapio .nav-link:hover{
+    color: #e15f41; /* Cor laranja para os botões inativos */
+}
+
+.social-links li {
+    list-style: none;
+    display: inline;
+}
+
+.social-links a {
+    text-decoration: none;
+}
+
+@media (max-width: 767px) {
+    .carousel-item img {
+        height: 280px;
+    }
+}
